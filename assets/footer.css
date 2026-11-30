@@ -94,6 +94,16 @@ footer.site-footer .foot-social svg {
   width: 20px;
   height: 20px;
 }
+footer.site-footer .foot-legal {
+  margin: 18px 0 0;
+}
+footer.site-footer .foot-legal a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+footer.site-footer .foot-legal a:hover,
+footer.site-footer .foot-legal a:focus-visible { color: var(--gold); }
 footer.site-footer .foot-label {
   display: inline-block;
   margin: 0 0 12px;
