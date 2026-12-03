@@ -2,11 +2,7 @@
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5KGFFVWR');</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];function g(){if(w.__gtmLoaded)return;w.__gtmLoaded=1;w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}['pointerdown','keydown','touchstart','scroll'].forEach(function(e){w.addEventListener(e,g,{once:true,passive:true});});w.addEventListener('load',function(){w.setTimeout(g,8000);});})(window,document,'script','dataLayer','GTM-5KGFFVWR');</script>
 <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -416,13 +412,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       background: #071427;
       box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
     }
-    .video-frame iframe {
+    .video-frame iframe,
+    .yt-facade {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       border: 0;
     }
+    .yt-facade {
+      display: grid;
+      place-items: center;
+      padding: 0;
+      background:
+        radial-gradient(120px 120px at 50% 42%, rgba(255, 167, 39, 0.28), transparent 70%),
+        #071427;
+      color: #fff;
+      cursor: pointer;
+    }
+    .yt-facade span {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      position: relative;
+    }
+    .yt-facade span:before {
+      content: "";
+      position: absolute;
+      left: 30px;
+      top: 24px;
+      border-style: solid;
+      border-width: 13px 0 13px 20px;
+      border-color: transparent transparent transparent #1a1206;
+    }
+    .yt-facade:hover span,
+    .yt-facade:focus-visible span { transform: scale(1.06); }
     .ticks { margin: 18px 0 0; padding: 0; list-style: none; }
     .ticks li {
       position: relative;
@@ -1000,8 +1026,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <section class="reviews" aria-label="Customer reviews">
-      <script src="https://reputationhub.site/reputation/assets/review-widget.js"></script>
-      <iframe class="lc_reviews_widget" title="Greatchoice Technologies reviews" src="https://reputationhub.site/reputation/widgets/review_widget/xo6h7rlaGCUdbjwUFKNQ?widgetId=6a57db4a7c5f0ffc4657054c" frameborder="0" scrolling="no" style="min-width: 100%; width: 100%;"></iframe>
+      <iframe class="lc_reviews_widget" title="Greatchoice Technologies reviews" data-src="https://reputationhub.site/reputation/widgets/review_widget/xo6h7rlaGCUdbjwUFKNQ?widgetId=6a57db4a7c5f0ffc4657054c" scrolling="no"></iframe>
     </section>
 
     <section class="services" id="solutions">
@@ -1086,7 +1111,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div>
             <h3>What is managed services</h3>
             <div class="video-frame">
-              <iframe title="What is Managed Services" src="https://www.youtube.com/embed/aCF7hXJ6K1A?controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;disablekb=1&amp;fs=0&amp;iv_load_policy=3" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
+              <button type="button" class="yt-facade" aria-label="Play what is managed services" data-src="https://www.youtube.com/embed/aCF7hXJ6K1A?autoplay=1&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;disablekb=1&amp;fs=0&amp;iv_load_policy=3">
+                <span aria-hidden="true"></span>
+              </button>
             </div>
           </div>
           <div>
@@ -1108,7 +1135,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="wide">
         <p class="tour-lead">Swipe around to see the service we handle in a business.</p>
         <div class="tour-frame">
-          <iframe id="tour-embeded" name="Our Services" title="Tour of the services we handle in a business" src="https://tour.panoee.net/iframe/6a4fd4e730a07731ac637d15" width="100%" height="620" scrolling="no" allow="vr; xr; accelerometer; gyroscope; autoplay" allowfullscreen loading="eager"></iframe>
+          <iframe id="tour-embeded" name="Our Services" title="Tour of the services we handle in a business" data-src="https://tour.panoee.net/iframe/6a4fd4e730a07731ac637d15" width="100%" height="620" scrolling="no" allow="vr; xr; accelerometer; gyroscope; autoplay" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -1161,9 +1188,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p>I highly recommend GreatChoice Technologies to any business looking for a trusted IT partner that delivers outstanding service, reliable support, and real peace of mind.</p>
             <footer>
               <a class="quote-link" href="https://dennisinsurancesolutions.com/" target="_blank" rel="noopener">
-                <img class="quote-photo" src="media/testimonials/lori.jpg" alt="">
+                <img class="quote-photo" src="media/testimonials/lori.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
                 <span class="quote-id"><strong>Lori Dennis</strong><span>Dennis Insurance &amp; Payroll Solutions</span></span>
-                <img class="quote-logo" src="media/testimonials/lori-logo.jpg" alt="">
+                <img class="quote-logo" src="media/testimonials/lori-logo.webp" alt="" width="336" height="336" loading="lazy" decoding="async">
               </a>
             </footer>
           </blockquote>
@@ -1182,9 +1209,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p>If you're looking for a technology team that truly delivers, I can't recommend Greatchoice Technologies highly enough.</p>
             <footer>
               <a class="quote-link" href="https://www.kw.digital/" target="_blank" rel="noopener">
-                <img class="quote-photo quote-photo-kelly" src="media/testimonials/kelly.jpg" alt="">
+                <img class="quote-photo quote-photo-kelly" src="media/testimonials/kelly.webp" alt="" width="160" height="200" loading="lazy" decoding="async">
                 <span class="quote-id"><strong>Kelly White</strong><span>KW Digital</span></span>
-                <img class="quote-logo" src="media/testimonials/kelly-logo.jpg" alt="">
+                <img class="quote-logo" src="media/testimonials/kelly-logo.webp" alt="" width="336" height="336" loading="lazy" decoding="async">
               </a>
             </footer>
           </blockquote>
@@ -1367,7 +1394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var heroVideo = document.getElementById("hero-video");
     if (heroVideo && window.matchMedia("(min-width: 781px)").matches) {
       var source = document.createElement("source");
-      source.src = "media/184489-873483996_medium-1.webm";
+      source.src = "media/homevideohero.webm";
       source.type = "video/webm";
       heroVideo.appendChild(source);
       heroVideo.load();
@@ -1377,6 +1404,57 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }
     } else if (heroVideo) {
       heroVideo.remove();
+    }
+    var mediaArmed = false;
+    function loadReviews() {
+      var frame = document.querySelector(".lc_reviews_widget");
+      if (!frame || frame.getAttribute("src")) return;
+      frame.src = frame.getAttribute("data-src");
+      var widget = document.createElement("script");
+      widget.src = "https://reputationhub.site/reputation/assets/review-widget.js";
+      widget.async = true;
+      document.body.appendChild(widget);
+    }
+    function armMedia() {
+      if (mediaArmed) return;
+      mediaArmed = true;
+      loadReviews();
+    }
+    ["pointerdown", "keydown", "touchstart", "scroll"].forEach(function (name) {
+      window.addEventListener(name, armMedia, { once: true, passive: true });
+    });
+    window.addEventListener("load", function () { setTimeout(armMedia, 8000); });
+
+    var tour = document.getElementById("tour-embeded");
+    if (tour) {
+      var startTour = function () {
+        if (!tour.getAttribute("src")) tour.src = tour.getAttribute("data-src");
+      };
+      if ("IntersectionObserver" in window) {
+        var tourWatch = new IntersectionObserver(function (entries) {
+          if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+          tourWatch.disconnect();
+          startTour();
+        }, { rootMargin: "400px" });
+        tourWatch.observe(tour);
+      } else {
+        startTour();
+      }
+    }
+
+    var videoFrame = document.querySelector(".video-frame");
+    if (videoFrame) {
+      videoFrame.addEventListener("click", function (event) {
+        var button = event.target.closest(".yt-facade");
+        if (!button) return;
+        var player = document.createElement("iframe");
+        player.title = "What is Managed Services";
+        player.src = button.getAttribute("data-src");
+        player.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture";
+        player.referrerPolicy = "strict-origin-when-cross-origin";
+        player.setAttribute("allowfullscreen", "");
+        button.replaceWith(player);
+      });
     }
 
     var questions = [

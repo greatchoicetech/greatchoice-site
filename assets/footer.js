@@ -33,7 +33,7 @@
     + '<a href="https://www.linkedin.com/company/greatchoice-technologies" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.7 9.2H3.9V20h2.8V9.2zM5.3 3.8a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM20.2 13.3c0-2.8-1.5-4.3-3.6-4.3-1.6 0-2.4.9-2.8 1.5V9.2H11V20h2.8v-5.9c0-.3 0-.6.1-.9.3-.7.9-1.4 1.9-1.4 1.4 0 1.9 1 1.9 2.5V20h2.5v-6.7z"/></svg></a>'
     + '<a href="https://www.youtube.com/@greatchoice-technologies" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12.2s0-3.2-.4-4.6c-.2-.9-.9-1.6-1.8-1.8C19.2 5.4 12 5.4 12 5.4s-7.2 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 9 1 12.2 1 12.2s0 3.2.4 4.6c.2.9.9 1.6 1.8 1.8 1.6.4 8.8.4 8.8.4s7.2 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.4.4-4.6.4-4.6zM9.8 15.6V8.9l6.2 3.3-6.2 3.4z"/></svg></a>'
     + '</nav>'
-    + '<p class="foot-legal"><a href="' + u("privacy-policy/index.html") + '">Privacy policy</a> · <a href="' + u("terms-of-service/index.html") + '">Terms of Service</a></p>'
+    + '<p class="foot-legal"><a href="' + u("privacy-policy/index.html") + '">Privacy policy</a></p>'
     + '</div>'
     + '<div>'
     + '<p class="foot-label">Technical Services</p>'
