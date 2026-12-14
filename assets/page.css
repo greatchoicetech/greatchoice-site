@@ -1561,3 +1561,14 @@ section { padding: 88px 0; }
 @media (max-width: 640px) {
   .media-pair { grid-template-columns: 1fr; }
 }
+.reviewed-by { margin: 14px 0 0; padding-left: 12px; border-left: 3px solid var(--gold); color: var(--muted); font-size: 15px; }
+.reviewed-by a { color: var(--blue-light); text-decoration: none; }
+.reviewed-by a:hover { color: var(--gold); }
+.post-meta { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+.post-body { max-width: 760px; }
+.post-body h2 { margin: 36px 0 12px; }
+.post-body p, .post-body li { line-height: 1.7; }
+.post-body ul { padding-left: 22px; }
+.card h3 a { color: inherit; text-decoration: none; }
+.card h3 a:hover { color: var(--gold); }
+.story-link { margin-top: 18px; }

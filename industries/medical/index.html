@@ -38,6 +38,60 @@
         "breadcrumb": { "@id": "https://greatchoice.com/industries/medical/#breadcrumb" }
       },
       {
+        "@type": "FAQPage",
+        "@id": "https://greatchoice.com/industries/medical/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do we know an IT provider can support every office we have?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ask where the work is done and who goes on site. Greatchoice is headquartered at 317 NE 36th Ave, Suite 3, Ocala, FL 34470. Most fixes are remote. When a job needs someone in the suite, a technician comes from Ocala. For a practice with more than one location, we put the offices, the equipment at each one, and the call path in writing before work starts, so the front desk at any office knows who to call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who handles it when the EHR or imaging system goes down?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on where the failure is, and the practice should know that in advance. We support the computers, printers, and network the software runs on, so a dead workstation, a lost connection, or a failed login is ours to start on. A fault inside the EHR or imaging application itself usually belongs to the software vendor. We agree the order of calls with the practice ahead of time, contact the vendor with the details they ask for, and stay on the issue from the network side until the office is working again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should a Business Associate Agreement cover, and who is responsible for what?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under HIPAA, a practice that lets a vendor handle protected health information needs a written Business Associate Agreement with that vendor. We sign one when the practice requires it. The agreement sets out how the vendor may use and protect that information. It does not move the practice's own HIPAA responsibilities to the vendor. The practice remains responsible for its compliance program. We describe in writing which technical tasks Greatchoice performs and which stay with the practice, so there are no gaps and no assumptions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who performs the HIPAA security risk analysis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Security Rule requires the covered entity, which is the practice, to conduct an accurate and thorough risk analysis. An IT provider can support it by documenting the computers, accounts, email and network, reporting what is in place, and helping the practice act on what the analysis finds. Decide at the start who leads the analysis, who supplies the technical inventory, and who keeps the written record. We agree that split with the practice. We do not guarantee a compliance outcome."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you know the backups will actually restore?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A backup that has never been restored is an assumption. Ask any provider how restores are tested, how often, what is restored (a single file, a mailbox, a whole system), and who in the practice sees the result. Greatchoice keeps backups of the records the office depends on so the practice has a way back if a computer or a file is lost. Greatchoice tests restores daily, so a failed backup is caught the day it happens, not on the day the practice needs it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Greatchoice work with other organizations that handle patient information?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. One example is Stone Creek Senior Health, a local health insurance agency that handles patient and member health information every day. Since 2023 we have been responsible for its cybersecurity, email security, and the same kind of compliance work around medical information that a practice needs. See the client story above."
+            }
+          }
+        ]
+      },
+      {
         "@type": "WebSite",
         "@id": "https://greatchoice.com/#website",
         "url": "https://greatchoice.com/",
@@ -100,6 +154,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h1>IT support for medical practices</h1>
           <p class="lead">The chart, the front desk, and the phones have to stay available while patients are in the office. Our team supports the computers and network your EHR uses, with backups and HIPAA-aligned security.</p>
           <p class="lead">Privately owned in Ocala since 2015. We sign a Business Associate Agreement when your practice requires one.</p>
+          <p class="reviewed-by">Reviewed by <a href="/about-greatchoice-technologies/#evan-meyerberg">Evan Meyerberg</a>, CompTIA Healthcare IT certified.</p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="https://api.leadconnectorhq.com/widget/booking/ybMUO7NPBwZgMAAdbudd" target="_blank" rel="noopener">Schedule a free technology analysis</a>
             <a class="btn btn-ghost" href="tel:+13523013016">Call 352-301-3016</a>
@@ -202,6 +257,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p><a href="/it-services/security-systems/">Security systems →</a></p>
           </article>
         </div>
+      </div>
+    </section>
+    <section class="band" id="stone-creek-senior-health">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Healthcare organizations that handle patient information</p>
+          <h2>Stone Creek Senior Health</h2>
+        </div>
+        <p><a href="https://stonecreekseniorhealth.com/" target="_blank" rel="noopener">Stone Creek Senior Health</a> is a health insurance agency that handles patient and member health information every day. It has trusted Greatchoice with its cybersecurity, its email security, and the compliance work that applies to its medical information since 2023. These three areas overlap: email is a common route for attacks on health information, and compliance work depends on the security controls behind it. We handle them together, as one ongoing responsibility.</p>
+      </div>
+    </section>
+    <section id="compare-providers">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Choosing a provider</p>
+          <h2>How to compare IT providers for a medical practice</h2>
+          <p>Six questions to put to any IT provider, including us, before you sign. Answers below are how Greatchoice responds.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq">
+            <summary><h3>How do we know an IT provider can support every office we have?</h3></summary>
+            <p>Ask where the work is done and who goes on site. Greatchoice is headquartered at 317 NE 36th Ave, Suite 3, Ocala, FL 34470. Most fixes are remote. When a job needs someone in the suite, a technician comes from Ocala. For a practice with more than one location, we put the offices, the equipment at each one, and the call path in writing before work starts, so the front desk at any office knows who to call.</p>
+          </details>
+          <details class="faq">
+            <summary><h3>Who handles it when the EHR or imaging system goes down?</h3></summary>
+            <p>It depends on where the failure is, and the practice should know that in advance. We support the computers, printers, and network the software runs on, so a dead workstation, a lost connection, or a failed login is ours to start on. A fault inside the EHR or imaging application itself usually belongs to the software vendor. We agree the order of calls with the practice ahead of time, contact the vendor with the details they ask for, and stay on the issue from the network side until the office is working again.</p>
+          </details>
+          <details class="faq">
+            <summary><h3>What should a Business Associate Agreement cover, and who is responsible for what?</h3></summary>
+            <p>Under HIPAA, a practice that lets a vendor handle protected health information needs a written Business Associate Agreement with that vendor. We sign one when the practice requires it. The agreement sets out how the vendor may use and protect that information. It does not move the practice's own HIPAA responsibilities to the vendor. The practice remains responsible for its compliance program. We describe in writing which technical tasks Greatchoice performs and which stay with the practice, so there are no gaps and no assumptions.</p>
+          </details>
+          <details class="faq">
+            <summary><h3>Who performs the HIPAA security risk analysis?</h3></summary>
+            <p>The Security Rule requires the covered entity, which is the practice, to conduct an accurate and thorough risk analysis. An IT provider can support it by documenting the computers, accounts, email and network, reporting what is in place, and helping the practice act on what the analysis finds. Decide at the start who leads the analysis, who supplies the technical inventory, and who keeps the written record. We agree that split with the practice. We do not guarantee a compliance outcome.</p>
+          </details>
+          <details class="faq">
+            <summary><h3>How do you know the backups will actually restore?</h3></summary>
+            <p>A backup that has never been restored is an assumption. Ask any provider how restores are tested, how often, what is restored (a single file, a mailbox, a whole system), and who in the practice sees the result. Greatchoice keeps backups of the records the office depends on so the practice has a way back if a computer or a file is lost. Greatchoice tests restores daily, so a failed backup is caught the day it happens, not on the day the practice needs it.</p>
+          </details>
+          <details class="faq">
+            <summary><h3>Does Greatchoice work with other organizations that handle patient information?</h3></summary>
+            <p>Yes. One example is <a href="https://stonecreekseniorhealth.com/" target="_blank" rel="noopener">Stone Creek Senior Health</a>, a local health insurance agency that handles patient and member health information every day. Since 2023 we have been responsible for its cybersecurity, email security, and the same kind of compliance work around medical information that a practice needs. See the <a href="#stone-creek-senior-health">client story above</a>.</p>
+          </details>
+        </div>
+        <p class="story-link">Read more: <a href="/blog/choose-it-provider-medical-practice-ocala/">How to Choose an IT Provider for Your Medical Practice in Ocala</a>.</p>
       </div>
     </section>
     <section class="band" id="faq">
